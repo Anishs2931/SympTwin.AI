@@ -1,0 +1,10 @@
+.future__card h3 {
+  font-size: 1rem;
+  margin-bottom: 0.4rem;
+}
+
+.future__card p {
+  font-size: 0.9rem;
+  color: #555;
+  margin: 0;
+}

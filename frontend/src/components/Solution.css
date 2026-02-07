@@ -1,0 +1,31 @@
+.solution__intro {
+  max-width: 600px;
+  font-size: 1.05rem;
+  color: #444;
+}
+
+.solution__steps {
+  list-style: none;
+  margin-top: 2rem;
+  max-width: 640px;
+}
+
+.solution__step {
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #eee;
+  font-size: 0.95rem;
+}
+
+.solution__step:last-child {
+  border-bottom: none;
+}
+
+.solution__num {
+  font-size: 0.75rem;
+  color: #999;
+  flex-shrink: 0;
+  width: 1.6rem;
+}

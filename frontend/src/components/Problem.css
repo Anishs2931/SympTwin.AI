@@ -1,0 +1,14 @@
+.problem__card h3 {
+  margin: 0.75rem 0 0.4rem;
+  font-size: 1rem;
+}
+
+.problem__card p {
+  font-size: 0.9rem;
+  color: #555;
+  margin: 0;
+}
+
+.problem__icon {
+  display: flex;
+}

@@ -1,0 +1,16 @@
+.dash {
+  padding: 3rem 0 5rem;
+}
+
+.dash__welcome {
+  margin-bottom: 2rem;
+}
+
+.dash__welcome h2 {
+  text-align: left;
+}
+
+/* Tab panel area */
+.dash__content {
+  min-height: 400px;
+}

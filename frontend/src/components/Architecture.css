@@ -1,0 +1,65 @@
+.arch__flow {
+  max-width: 560px;
+}
+
+.arch__layer {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  padding: 1rem;
+  border: 1px solid #ccc;
+  transition: border-color 0.15s ease;
+}
+
+.arch__layer:hover {
+  border-color: #111;
+}
+
+.arch__num {
+  font-size: 0.75rem;
+  color: #999;
+  flex-shrink: 0;
+  padding-top: 0.15rem;
+}
+
+.arch__title {
+  margin: 0 0 0.2rem;
+  font-size: 1rem;
+}
+
+.arch__desc {
+  font-size: 0.88rem;
+  color: #555;
+  margin: 0;
+}
+
+.arch__connector {
+  display: flex;
+  justify-content: center;
+  padding: 0.25rem 0;
+}
+
+.arch__notes {
+  margin-top: 3rem;
+  border: 1px solid #ccc;
+  padding: 1.5rem;
+  max-width: 560px;
+}
+
+.arch__notes h3 {
+  margin-bottom: 0.75rem;
+}
+
+.arch__notes ul {
+  list-style: none;
+}
+
+.arch__notes li {
+  font-size: 0.9rem;
+  padding: 0.3rem 0;
+  border-bottom: 1px solid #eee;
+}
+
+.arch__notes li:last-child {
+  border-bottom: none;
+}

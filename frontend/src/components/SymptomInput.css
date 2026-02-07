@@ -1,0 +1,230 @@
+.symptom-input h3 {
+  margin-bottom: 0.4rem;
+}
+
+.symptom-input__hint {
+  font-size: 0.9rem;
+  color: #666;
+  max-width: 600px;
+  margin-bottom: 1.25rem;
+}
+
+.symptom-input__field textarea {
+  width: 100%;
+  max-width: 600px;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 0.95rem;
+  padding: 0.75rem;
+  border: 1px solid #bbb;
+  border-radius: 0;
+  background: #fff;
+  color: #111;
+  outline: none;
+  resize: vertical;
+  transition: border-color 0.15s ease;
+}
+
+.symptom-input__field textarea:focus {
+  border-color: #111;
+}
+
+.symptom-input__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 600px;
+  margin-top: 0.5rem;
+}
+
+.symptom-input__count {
+  font-size: 0.7rem;
+  color: #999;
+}
+
+.symptom-input__error {
+  font-size: 0.78rem;
+  border: 1px solid #111;
+  padding: 0.5rem 0.75rem;
+  max-width: 600px;
+  margin-top: 1rem;
+  letter-spacing: 0.02em;
+}
+
+/* ---- Emergency banner ---- */
+.symptom-input__emergency {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  border: 2px solid #111;
+  padding: 0.65rem 1rem;
+  margin-bottom: 1.25rem;
+  font-weight: 600;
+  font-size: 0.88rem;
+  letter-spacing: 0.02em;
+}
+
+.emergency-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border: 2px solid #111;
+  border-radius: 50%;
+  font-weight: 800;
+  font-size: 0.82rem;
+  flex-shrink: 0;
+}
+
+/* ---- Result card ---- */
+.symptom-input__result {
+  border: 1px solid #ccc;
+  padding: 1.5rem;
+  margin-top: 2rem;
+  max-width: 600px;
+  transition: border-color 0.15s ease;
+}
+
+.symptom-input__result:hover {
+  border-color: #111;
+}
+
+.symptom-input__result-head {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.symptom-input__result-head h3 {
+  margin: 0;
+}
+
+/* ---- Risk badge ---- */
+.risk-badge {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.7rem;
+  letter-spacing: 0.06em;
+  padding: 0.2rem 0.55rem;
+  border: 1px solid #111;
+  text-transform: uppercase;
+}
+
+.risk--low { border-style: solid; }
+.risk--medium { border-width: 2px; }
+.risk--high { border-width: 2px; font-weight: 700; }
+.risk--critical { border-width: 3px; font-weight: 800; }
+
+/* ---- Summary ---- */
+.symptom-input__summary {
+  font-size: 0.9rem;
+  color: #444;
+  margin-bottom: 1.25rem;
+  line-height: 1.55;
+  max-width: 560px;
+}
+
+/* ---- Base info table ---- */
+.symptom-input__table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.82rem;
+}
+
+.symptom-input__table td {
+  padding: 0.4rem 0.75rem 0.4rem 0;
+  border-bottom: 1px solid #eee;
+  vertical-align: middle;
+}
+
+.symptom-input__table td:first-child {
+  color: #888;
+  width: 90px;
+  white-space: nowrap;
+}
+
+.symptom-input__bar-wrap {
+  display: inline-block;
+  width: 100px;
+  height: 6px;
+  background: #eee;
+  margin-right: 0.5rem;
+  vertical-align: middle;
+}
+
+.symptom-input__bar {
+  height: 100%;
+  background: #111;
+}
+
+/* ---- Sections (conditions, recommendations) ---- */
+.symptom-input__section {
+  margin-top: 1.25rem;
+}
+
+.symptom-input__section h4 {
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 0.65rem;
+  color: #555;
+}
+
+/* ---- Possible conditions ---- */
+.condition-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.condition-item {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.35rem 0;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 0.8rem;
+}
+
+.condition-name {
+  min-width: 140px;
+  flex-shrink: 0;
+}
+
+.condition-bar-wrap {
+  flex: 1;
+  height: 5px;
+  background: #eee;
+}
+
+.condition-bar {
+  height: 100%;
+  background: #111;
+}
+
+.condition-pct {
+  min-width: 36px;
+  text-align: right;
+  color: #888;
+  font-size: 0.75rem;
+}
+
+/* ---- Recommendations ---- */
+.recommendation-list {
+  padding-left: 1.2rem;
+  margin: 0;
+}
+
+.recommendation-list li {
+  font-size: 0.85rem;
+  line-height: 1.6;
+  margin-bottom: 0.25rem;
+}
+
+/* ---- Timestamp ---- */
+.symptom-input__ts {
+  font-size: 0.7rem;
+  color: #999;
+  margin-top: 1rem;
+  margin-bottom: 0;
+}

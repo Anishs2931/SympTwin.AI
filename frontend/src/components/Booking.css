@@ -1,0 +1,29 @@
+.booking__form {
+  max-width: 640px;
+}
+
+.booking__confirmation {
+  border: 1px solid #111;
+  padding: 2rem;
+  max-width: 500px;
+}
+
+.booking__confirmation p:first-child {
+  font-size: 0.9rem;
+  margin-bottom: 0.75rem;
+}
+
+.field-error {
+  display: block;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.7rem;
+  color: #111;
+  margin-top: 0.25rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.form-group input.error,
+.form-group select.error {
+  border-color: #111;
+}

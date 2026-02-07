@@ -1,0 +1,113 @@
+.dashnav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #fafafa;
+  border-bottom: 1px solid #ddd;
+  padding: 0.6rem 0;
+}
+
+.dashnav__inner {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.dashnav__brand {
+  background: none;
+  border: none;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #111;
+  cursor: pointer;
+  padding: 0;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.dashnav__brand:hover {
+  opacity: 0.7;
+}
+
+.dashnav__tabs {
+  display: flex;
+  list-style: none;
+  gap: 0;
+  flex: 1;
+}
+
+.dashnav__tab {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.73rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #888;
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  white-space: nowrap;
+}
+
+.dashnav__tab:hover {
+  color: #444;
+}
+
+.dashnav__tab--active {
+  color: #111;
+  border-bottom-color: #111;
+}
+
+.dashnav__user {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-left: auto;
+  flex-shrink: 0;
+}
+
+.dashnav__name {
+  font-size: 0.75rem;
+  color: #555;
+}
+
+.dashnav__logout {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  background: none;
+  border: 1px solid #bbb;
+  color: #555;
+  padding: 0.25rem 0.6rem;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.dashnav__logout:hover {
+  border-color: #111;
+  color: #111;
+}
+
+@media (max-width: 768px) {
+  .dashnav__inner {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .dashnav__tabs {
+    order: 3;
+    width: 100%;
+    overflow-x: auto;
+    border-top: 1px solid #eee;
+    padding-top: 0.4rem;
+  }
+
+  .dashnav__tab {
+    font-size: 0.68rem;
+    padding: 0.4rem 0.75rem;
+  }
+}

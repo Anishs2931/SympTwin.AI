@@ -1,0 +1,69 @@
+.auth {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 2rem 1.5rem;
+}
+
+.auth__card {
+  width: 100%;
+  max-width: 400px;
+  border: 1px solid #ccc;
+  padding: 2.5rem 2rem;
+}
+
+.auth__title {
+  text-align: left;
+  margin-bottom: 0.5rem;
+}
+
+.auth__error {
+  font-size: 0.78rem;
+  border: 1px solid #111;
+  padding: 0.5rem 0.75rem;
+  margin-bottom: 1rem;
+  letter-spacing: 0.02em;
+}
+
+.auth__footer {
+  font-size: 0.85rem;
+  color: #666;
+  margin-top: 1.25rem;
+  text-align: center;
+}
+
+.auth__link {
+  background: none;
+  border: none;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #111;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  padding: 0;
+}
+
+.auth__link:hover {
+  color: #555;
+}
+
+.auth__back {
+  display: inline-block;
+  background: none;
+  border: none;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.78rem;
+  color: #888;
+  cursor: pointer;
+  padding: 0;
+  margin-bottom: 1.25rem;
+  letter-spacing: 0.02em;
+  transition: color 0.15s ease;
+}
+
+.auth__back:hover {
+  color: #111;
+}

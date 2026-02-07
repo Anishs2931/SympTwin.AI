@@ -1,0 +1,41 @@
+.disclaimer__box {
+  border: 1px solid #ccc;
+  padding: 1.5rem;
+  margin-bottom: 1.25rem;
+  max-width: 640px;
+}
+
+.disclaimer__box h3 {
+  font-size: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.disclaimer__box ul {
+  list-style: none;
+  margin: 0.5rem 0;
+}
+
+.disclaimer__box li {
+  font-size: 0.9rem;
+  padding: 0.25rem 0;
+  border-bottom: 1px solid #eee;
+}
+
+.disclaimer__box li:last-child {
+  border-bottom: none;
+}
+
+.disclaimer__consent {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.8rem;
+  margin-top: 0.75rem;
+  cursor: pointer;
+}
+
+.disclaimer__consent input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  accent-color: #111;
+}
